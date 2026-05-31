@@ -1,0 +1,14 @@
+# Obsidian 配置文件（不备份，避免多设备冲突）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/appearance.json
+.obsidian/hotkeys.json
+.obsidian/config.json
+.trash/
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
+desktop.ini
